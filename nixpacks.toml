@@ -1,0 +1,15 @@
+[phases.setup]
+nixPkgs = ["nodejs-18_x"]
+
+[phases.install]
+cmds = [
+  "npm install --prefix backend",
+  "npm install --prefix frontend",
+  "npm run build --prefix frontend"
+]
+
+[phases.build]
+cmds = []
+
+[start]
+cmd = "node backend/src/index.js"
