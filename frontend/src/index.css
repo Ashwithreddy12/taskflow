@@ -320,7 +320,12 @@ tr:hover td { background: var(--bg-hover); }
 
 /* Responsive */
 @media (max-width: 768px) {
-  .sidebar { display: none; }
-  .page-header { padding: 16px 16px 0; }
-  .page-body { padding: 0 16px 16px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .dash-grid { grid-template-columns: 1fr; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .task-meta { flex-wrap: wrap; }
+  table { font-size: 12px; }
+  th, td { padding: 8px; }
 }
+
